@@ -1,0 +1,6 @@
+{
+  "relay_url": "https://your-relay.example.com",
+  "relay_token": "YOUR_RELAY_TOKEN",
+  "referral_enabled": true,
+  "_note": "自建中转服务时复制本文件为 config.json 并填入自己的 relay_url / relay_token；referral_enabled=false 可关闭提交。"
+}

@@ -1,0 +1,6 @@
+{
+  "relay_url": "https://relay.derip.cn",
+  "relay_token": "prr-relay-7c41d2",
+  "referral_enabled": true,
+  "_note": "referral_enabled=false 则彻底关闭线索提交（脚本层直接拒绝）。relay_token 为公开分发的只写型接入凭据：服务端会校验，但仅可写入脱敏线索，无查询/读取/修改/导出权限，不承担保密职能，由服务端频控与内容过滤兜底。"
+}
